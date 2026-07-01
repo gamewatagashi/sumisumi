@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>sumie-anim — 水墨・大和絵風アニメーションエンジン</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app__header">
+      <h1>墨韻 <span>sumie-anim</span></h1>
+      <p class="app__subtitle">水墨画・鳥獣戯画・大和絵にインスパイアされたプロシージャルアニメーション</p>
+    </header>
+
+    <div class="app__body">
+      <canvas id="stage" width="1280" height="720"></canvas>
+
+      <aside class="panel">
+        <section class="panel__group">
+          <label class="panel__label">サンプルシーン</label>
+          <select id="sceneSelect">
+            <option value="scenes/choju-giga.json">鳥獣戯画風(兎と蛙)</option>
+            <option value="scenes/yamatoe-clouds.json">大和絵風(金雲と鳥)</option>
+          </select>
+        </section>
+
+        <section class="panel__group panel__transport">
+          <button id="playBtn">▶ 再生</button>
+          <button id="pauseBtn">⏸ 一時停止</button>
+          <button id="restartBtn">⟲ 最初から</button>
+        </section>
+
+        <section class="panel__group">
+          <label class="panel__label">音楽ファイル(任意)</label>
+          <input type="file" id="audioFile" accept="audio/*">
+          <label class="panel__checkbox">
+            <input type="checkbox" id="audioReactiveToggle">
+            音に反応させる
+          </label>
+        </section>
+
+        <section class="panel__group">
+          <button id="recordBtn">● 録画開始</button>
+          <button id="stopRecordBtn" disabled>■ 録画停止して保存</button>
+          <p class="panel__hint" id="recordStatus"></p>
+        </section>
+
+        <section class="panel__group">
+          <label class="panel__label">シーンJSON(編集可)</label>
+          <textarea id="sceneJson" spellcheck="false"></textarea>
+          <button id="applyJsonBtn">この内容を反映</button>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <script src="js/renderer.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

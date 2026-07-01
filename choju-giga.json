@@ -1,0 +1,48 @@
+{
+  "palette": "sumie",
+  "duration": 10,
+  "background": { "texture": "washi", "tone": "warm" },
+  "elements": [
+    {
+      "type": "reed",
+      "position": { "x": 0.12, "y": 0.82 },
+      "scale": 0.16,
+      "count": 5
+    },
+    {
+      "type": "reed",
+      "position": { "x": 0.85, "y": 0.85 },
+      "scale": 0.14,
+      "count": 4
+    },
+    {
+      "type": "rabbit",
+      "motion": "hop",
+      "position": { "x": 0.32, "y": 0.72 },
+      "scale": 0.11,
+      "start": 0,
+      "audioReactive": { "band": "mid" }
+    },
+    {
+      "type": "frog",
+      "motion": "jump",
+      "position": { "x": 0.58, "y": 0.8 },
+      "scale": 0.08,
+      "start": 0.6,
+      "audioReactive": { "band": "bass" }
+    },
+    {
+      "type": "kasumi",
+      "position": { "y": 0.15 },
+      "thickness": 0.1,
+      "speed": 0.01,
+      "tone": "ink"
+    },
+    {
+      "type": "bird",
+      "position": { "y": 0.22 },
+      "scale": 0.035,
+      "speed": 0.045
+    }
+  ]
+}
